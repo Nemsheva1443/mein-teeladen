@@ -1,0 +1,163 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+h1::before {
+  content: "🍵 ";
+}
+
+h1,
+h2,
+h3 {
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #f5f7fb;
+  color: #1f2937;
+}
+
+header {
+  padding: 20px;
+  background-color: #0f172a;
+}
+
+header nav ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+}
+
+header nav ul li a {
+  color: #deeade;
+  text-decoration: none;
+}
+
+.teehaus {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 40px;
+}
+
+.teehaus p {
+  max-width: 700px;
+  line-height: 2;
+  margin: 40px;
+}
+
+.teehaus a {
+  color: #040c17;
+  text-decoration: none;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+.teehaus a::before {
+  content: "👉";
+}
+
+.aboutus {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.teequalität {
+  width: 100%;
+  max-width: 400px;
+  max-height: 400px;
+  margin: 10px;
+}
+
+.aboutus p {
+  text-align: center;
+  max-width: 700px;
+  line-height: 2;
+  margin: 40px;
+}
+
+.tees {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 60px;
+}
+
+.unseretees p {
+  text-align: center;
+  line-height: 2;
+  margin: 40px;
+}
+
+.card {
+  width: 320px;
+  min-height: 220px;
+  padding: 1.25rem;
+  border: 1px solid rgba(32, 29, 29, 0.2);
+  border-radius: 16px;
+  background-color: #0f172a;
+  background-image: url("image/tee.jpg");
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: 140px;
+  color: white;
+}
+
+.teams {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  margin: 40px;
+}
+
+.card-team {
+  width: 320px;
+  padding: 1.25rem;
+  border: 1px solid rgba(32, 29, 29, 0.2);
+  border-radius: 16px;
+  background-color: rgb#deeade;
+}
+
+.card-team img {
+  width: 100%;
+  height: 200 px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px auto;
+  width: 100%;
+  max-width: 300px;
+}
+
+.form-group {
+  display: flex;
+  margin-bottom: 10px;
+
+  padding: 10px;
+}
+
+.form-group label {
+  margin-bottom: 10px;
+  padding-right: 20px;
+}
+
+#name,
+#email,
+#message {
+  width: 320px;
+  padding: 8px;
+}

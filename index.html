@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#about">Über uns</a></li>
+          <li><a href="#menü">Menü</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="teehaus">
+        <h1>Tee Haus</h1>
+        <h2>Deine Tasse. Dein Moment...</h2>
+        <p>
+          <strong>
+            <em>
+              Entdecke seltene Tees aus den entlegensten Regionen der Welt – von
+              den nebligen Bergen Yunnans bis zu den grünen Hängen Japans. Jeder
+              Tee erzählt seine eigene Geschichte. Nimm dir Zeit, probiere etwas
+              Neues und finde den Tee, der perfekt zu deinem ganz persönlichen
+              Moment passt.
+            </em></strong
+          >
+        </p>
+        <a href="#unseretees">Unsere Tees</a>
+      </section>
+
+      <section class="aboutus" id="about">
+        <h2>Über Uns</h2>
+        <img src="image/qualität.jpg" alt="Teequaität" class="teequalität" />
+
+        <p>
+          <strong
+            ><em>
+              Wir sind ein kleines Teeunternehmen und bieten ausgewählte Grün-,
+              Schwarz- und Früchtetees an. Unser Unternehmen wurde mit dem Ziel
+              gegründet, guten Tee für den Alltag einfach zugänglich zu machen.
+              Wir wählen unsere Tees sorgfältig aus und legen Wert auf Qualität
+              und guten Geschmack.
+            </em>
+          </strong>
+        </p>
+      </section>
+
+      <section class="unseretees" id="menü">
+        <h2>Unsere Tees</h2>
+
+        <p>
+          <strong
+            ><em>
+              Ein milder Tee für den Alltag, der sich unkompliziert zu
+              Frühstück, Nachmittag oder einer kleinen Pause zwischendurch
+              genießen lässt.</em
+            >
+          </strong>
+        </p>
+
+        <section class="tees">
+          <article class="card">
+            <h3 class="card-title">Grün</h3>
+            <p class="card-text">
+              Leicht herb und frisch im Geschmack, mit einer angenehmen grünen
+              Note.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Schwarz</h3>
+            <p class="card-text">
+              Kräftiger Geschmack mit einer leicht herben Note und einem warmen
+              Charakter.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Früchtig</h3>
+            <p class="card-text">
+              Angenehm süß mit einer leichten Säure – besonders lecker heiß an
+              kalten Tagen
+            </p>
+          </article>
+        </section>
+
+        <section id="kontakt">
+          <h2>Unsere Teams</h2>
+        </section>
+
+        <section class="teams">
+          <article class="card-team">
+            <h3 class="card-title">Gründer und Teeliebhaber</h3>
+            <div>
+              <img src="image/director.jpg" alt="Gründer" />
+            </div>
+            <p class="card-text">
+              Herr Mustermann Wählt jede Teesorte pesönlich aus
+            </p>
+          </article>
+
+          <article class="card-team">
+            <h3 class="card-title">Teeexperte/Beratung</h3>
+            <div>
+              <img src="image/wiese.jpg" alt="Beratung" />
+            </div>
+            <p class="card-text">
+              Frau Wiese weißt genau, welcher Tee bei Stress hilft
+            </p>
+          </article>
+
+          <article class="card-team">
+            <h3 class="card-title">Service</h3>
+            <div>
+              <img src="image/seele.jpg" alt="Service" />
+            </div>
+            <p class="card-text">
+              Frau Grünewald ist der gute Seele hinter der Theke
+            </p>
+          </article>
+        </section>
+      </section>
+
+      <footer>
+        <aside>
+          <h3>Kontakt</h3>
+          <form
+            action="https://formspree.io/f/mwlkevoe"
+            method="POST"
+            class="contact-form"
+          >
+            <div class="form-group">
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Nachricht:</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit">Senden</button>
+          </form>
+        </aside>
+      </footer>
+    </main>
+  </body>
+</html>
